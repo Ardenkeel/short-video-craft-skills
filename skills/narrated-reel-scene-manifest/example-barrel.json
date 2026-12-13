@@ -1,0 +1,36 @@
+{
+  "question": "How can you tell when a rain barrel is full without opening the lid?",
+  "duration_ms": 13500,
+  "assets": {
+    "barrel-diagram": "Original illustration planned for this fictional example"
+  },
+  "scenes": [
+    {
+      "id": "show-lid",
+      "start_ms": 0,
+      "end_ms": 3500,
+      "narration": "With the lid closed, the water level is hidden.",
+      "visual": "Point at the closed lid and fade in the side wall.",
+      "caption": "Closed lid hides the level",
+      "asset_id": "barrel-diagram"
+    },
+    {
+      "id": "show-indicator",
+      "start_ms": 3500,
+      "end_ms": 8700,
+      "narration": "A clear tube beside the barrel shows the level inside.",
+      "visual": "Show the connected side tube and raise both water lines together.",
+      "caption": "Read the level at the side",
+      "asset_id": "barrel-diagram"
+    },
+    {
+      "id": "read-full",
+      "start_ms": 8700,
+      "end_ms": 13500,
+      "narration": "When the water meets the top mark, the barrel is full.",
+      "visual": "Hold on the water line meeting the marked fill level.",
+      "caption": "Water reaches the full mark",
+      "asset_id": "barrel-diagram"
+    }
+  ]
+}

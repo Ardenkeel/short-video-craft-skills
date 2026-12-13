@@ -1,0 +1,9 @@
+id,format,age_days,views,role
+demo-candidate,vertical-short,11,1680,candidate
+peer-1,vertical-short,8,410,peer
+peer-2,vertical-short,10,640,peer
+peer-3,vertical-short,11,560,peer
+peer-4,vertical-short,13,480,peer
+peer-5,vertical-short,14,760,peer
+different-format,long-form,10,8000,peer
+outside-window,vertical-short,24,6200,peer
