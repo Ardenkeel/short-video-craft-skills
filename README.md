@@ -1,15 +1,22 @@
-# Short-video craft pack
+# Short-Video Studio
 
-A collection of practical workflows for planning, editing and reviewing original short videos. Open a skill's `SKILL.md` or give it to an assistant along with your brief and the linked example. The workflows work with your existing editor and require no bundled software or service.
+Plan, edit, package and review a short video with one continuous workflow.
 
 This pack was directed by Dylan, built by AI seats.
 
-| Start here | Use it to |
-| --- | --- |
-| [Storyboard before render](skills/storyboard-before-render/SKILL.md) | Agree on what the viewer sees and hears before making a full export. |
-| [Narrated reel scene manifest](skills/narrated-reel-scene-manifest/SKILL.md) | Hand off timing, visuals, narration and asset notes together. |
-| [Short-video outlier research](skills/short-video-outlier-research/SKILL.md) | Compare public view counts against matched uploads and choose an original idea to test. |
-| [Copy clarity audit](skills/copy-clarity-audit/SKILL.md) | Give promotional copy a concrete message, support its claims and check the next step. |
+Open the skills in order, or give each skill to an assistant with your own brief. The worked example shows how the handoffs fit together.
+
+| Step | Skill | Output |
+| --- | --- | --- |
+| 1 | [Outlier research](skills/short-video-outlier-research/SKILL.md) | Original testable audience question |
+| 2 | [Storyboard](skills/storyboard-before-render/SKILL.md) | Approved timed beats |
+| 3 | [Scene manifest](skills/narrated-reel-scene-manifest/SKILL.md) | Picture, voice and asset handoff |
+| 4 | [Better reels](skills/better-reels/SKILL.md) | Reviewed cut and timestamped changes |
+| 5 | [Copy clarity audit](skills/copy-clarity-audit/SKILL.md) | Checked claims and next step |
+| 6 | [Captions and covers](skills/captions-and-covers/SKILL.md) | Subtitle cues, post copy and cover |
+| 7 | [Video postmortem](skills/video-postmortem/SKILL.md) | One test for the next release |
+
+[Worked example](EXAMPLE.md) · [Picture checklist](pictures/README.md) · [Discovery targets](AWESOME-TARGETS.md)
 
 ## Runbooks
 
@@ -28,4 +35,14 @@ This pack was directed by Dylan, built by AI seats.
 - **Split audio cuts, listener reactions and pauses**. [Howmidforn on audio cuts](https://www.facebook.com/share/r/1CiVsf6C8i/), [Howmidforn on listener reactions](https://www.facebook.com/share/r/1CsLkJkqcz/) and [Howmidforn on anticipation](https://www.facebook.com/share/r/1CePfRV27J/).
 - **Experiment design and retention review**. [vidIQ on testing creative variables](https://www.facebook.com/share/r/1DCwsJECQB/), [Kien Nguyen (Kienobi) on the opening and sustained interest](https://www.facebook.com/share/r/18zMoSUqSr/) and [Kien Nguyen (Kienobi) on diagnosing retention drops](https://www.facebook.com/share/r/1WjVvQ4Cs3/).
 
-The examples contain original draft material or fictional data. The [MIT licence](LICENSE) covers the original pack material. Linked creator material remains subject to its own rights.
+- Opening, pacing and editorial sound. [Kallaway](https://www.youtube.com/watch?v=2byPP_9F0-Q), [Logan Smith](https://www.youtube.com/watch?v=IPW-MF8Kp0I) and [Learn By Leo](https://www.youtube.com/watch?v=sLgHqZSe2o0).
+- Title and cover promise. [Nathan Curtiss](https://www.facebook.com/share/r/1d27svsdj8/).
+- Postmortem metric definitions. [YouTube Help on retention](https://support.google.com/youtube/answer/9314415) and [Shorts analytics](https://support.google.com/youtube/answer/12942217?co=YOUTUBE._YTVideoType%3Dshorts).
+
+## Recommended GitHub topics
+
+agent-skills, short-form-video, video-editing, storyboard, captions, video-analytics
+
+The [MIT licence](LICENSE) covers the original workflow text and written examples. Creator links point to the creators' own material.
+
+If this workflow helped you, a GitHub star is welcome.
